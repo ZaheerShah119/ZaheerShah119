@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Highlights: 7th semester BSSE, graduating 2027, Computer Operator diploma 2025, started BSSE 2023">
+<title>Highlights: 7th semester BSSE, graduating 2027, Computer Operator diploma 2025, started BSSE 2023</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#14183a"/><stop offset="1" stop-color="#0c1f2e"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+<linearGradient id="acm" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#3b82f6"><animate attributeName="stop-color" values="#3b82f6;#8b5cf6;#14b8a6;#3b82f6" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#14b8a6"><animate attributeName="stop-color" values="#14b8a6;#3b82f6;#8b5cf6;#14b8a6" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif}
+.card{opacity:0;animation:u .8s forwards}@keyframes u{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+</style>
+<g class="card" style="animation-delay:0.0s"><rect x="5" y="5" width="230" height="140" rx="16" fill="url(#bg)" stroke="url(#ac)" stroke-width="1.5"/>
+<text x="120" y="64" text-anchor="middle" font-size="42" font-weight="800" fill="url(#acm)">7th</text>
+<text x="120" y="94" text-anchor="middle" font-size="16" font-weight="600" fill="#e2e8f0">Semester</text>
+<text x="120" y="119" text-anchor="middle" font-size="13" fill="#94a3b8">BSSE student</text></g><g class="card" style="animation-delay:0.2s"><rect x="255" y="5" width="230" height="140" rx="16" fill="url(#bg)" stroke="url(#ac)" stroke-width="1.5"/>
+<text x="370" y="64" text-anchor="middle" font-size="42" font-weight="800" fill="url(#acm)">2027</text>
+<text x="370" y="94" text-anchor="middle" font-size="16" font-weight="600" fill="#e2e8f0">Expected graduation</text>
+<text x="370" y="119" text-anchor="middle" font-size="13" fill="#94a3b8">COMSATS Sahiwal</text></g><g class="card" style="animation-delay:0.4s"><rect x="505" y="5" width="230" height="140" rx="16" fill="url(#bg)" stroke="url(#ac)" stroke-width="1.5"/>
+<text x="620" y="64" text-anchor="middle" font-size="42" font-weight="800" fill="url(#acm)">2025</text>
+<text x="620" y="94" text-anchor="middle" font-size="16" font-weight="600" fill="#e2e8f0">Diploma completed</text>
+<text x="620" y="119" text-anchor="middle" font-size="13" fill="#94a3b8">Computer Operator</text></g><g class="card" style="animation-delay:0.6000000000000001s"><rect x="755" y="5" width="230" height="140" rx="16" fill="url(#bg)" stroke="url(#ac)" stroke-width="1.5"/>
+<text x="870" y="64" text-anchor="middle" font-size="42" font-weight="800" fill="url(#acm)">2023</text>
+<text x="870" y="94" text-anchor="middle" font-size="16" font-weight="600" fill="#e2e8f0">Started BSSE</text>
+<text x="870" y="119" text-anchor="middle" font-size="13" fill="#94a3b8">Software Engineering</text></g>
+</svg>

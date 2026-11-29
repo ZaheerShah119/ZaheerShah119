@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Banner: Zaheer Shah, Software Engineering Student and aspiring Full-Stack Developer. React, Node.js, Git, GitHub, Cloud Deployment, AI-driven web apps">
+<title>Banner: Zaheer Shah, Software Engineering Student and aspiring Full-Stack Developer. React, Node.js, Git, GitHub, Cloud Deployment, AI-driven web apps</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#14183a"/><stop offset="1" stop-color="#0c1f2e"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+<linearGradient id="acm" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#3b82f6"><animate attributeName="stop-color" values="#3b82f6;#8b5cf6;#14b8a6;#3b82f6" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#14b8a6"><animate attributeName="stop-color" values="#14b8a6;#3b82f6;#8b5cf6;#14b8a6" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif}
+.fade{opacity:0;animation:f 1s .1s forwards}.fade2{opacity:0;animation:f 1s .4s forwards}
+.slide{opacity:0;animation:s 1s .2s forwards}.chip{opacity:0;animation:f .6s forwards}
+@keyframes f{to{opacity:1}}@keyframes s{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:none}}
+</style>
+<rect width="1000" height="280" rx="22" fill="url(#bg)"/>
+<circle cx="860" cy="70" r="90" fill="#8b5cf6" fill-opacity="0.18"><animate attributeName="cx" values="860;820;860" dur="9s" repeatCount="indefinite"/><animate attributeName="cy" values="70;100;70" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="940" cy="220" r="70" fill="#14b8a6" fill-opacity="0.16"><animate attributeName="cy" values="220;190;220" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="700" cy="40" r="50" fill="#3b82f6" fill-opacity="0.16"><animate attributeName="cx" values="700;740;700" dur="11s" repeatCount="indefinite"/></circle>
+<text x="50" y="62" font-size="18" fill="#94a3b8" class="fade">Hi, I'm</text>
+<text x="50" y="125" font-size="60" font-weight="800" fill="url(#acm)" class="slide">Zaheer Shah</text>
+<text x="50" y="165" font-size="22" font-weight="600" fill="#e2e8f0" class="fade2">Software Engineering Student · Aspiring Full-Stack Developer</text>
+<text x="50" y="192" font-size="15" fill="#94a3b8" class="fade2">7th semester BSSE @ COMSATS Sahiwal · Web &amp; AI innovations</text>
+<g class="chip" style="animation-delay:0.6s"><rect x="50" y="212" width="79" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="url(#ac)" stroke-width="1.2"/><text x="89.5" y="234" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">React</text></g><g class="chip" style="animation-delay:0.75s"><rect x="141" y="212" width="97" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="url(#ac)" stroke-width="1.2"/><text x="189.5" y="234" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">Node.js</text></g><g class="chip" style="animation-delay:0.8999999999999999s"><rect x="250" y="212" width="61" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="url(#ac)" stroke-width="1.2"/><text x="280.5" y="234" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">Git</text></g><g class="chip" style="animation-delay:1.0499999999999998s"><rect x="323" y="212" width="88" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="url(#ac)" stroke-width="1.2"/><text x="367.0" y="234" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">GitHub</text></g><g class="chip" style="animation-delay:1.2s"><rect x="423" y="212" width="178" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="url(#ac)" stroke-width="1.2"/><text x="512.0" y="234" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">Cloud Deployment</text></g><g class="chip" style="animation-delay:1.35s"><rect x="613" y="212" width="196" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="url(#ac)" stroke-width="1.2"/><text x="711.0" y="234" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">AI-Driven Web Apps</text></g>
+<rect x="0" y="274" width="1000" height="6" fill="url(#ac)"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></rect>
+</svg>
